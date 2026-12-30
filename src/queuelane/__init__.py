@@ -1,3 +1,3 @@
-"""Queuelane application package."""
+"""queuelane application package"""
 
 __version__ = "0.1.0"

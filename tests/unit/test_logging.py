@@ -1,4 +1,4 @@
-"""Structured logging tests."""
+"""logging tests"""
 
 import json
 

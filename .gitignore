@@ -1,14 +1,14 @@
-# Python
+# python
 __pycache__/
 *.py[cod]
 *.egg-info/
 build/
 dist/
 
-# Virtual environments
+# virtual environments
 .venv/
 
-# Tooling caches
+# tooling caches
 .pytest_cache/
 .ruff_cache/
 .mypy_cache/
@@ -16,12 +16,12 @@ dist/
 coverage.xml
 htmlcov/
 
-# Environment files
+# environment files
 .env
 .env.*
 !.env.example
 
-# Local artifacts
+# local artifacts
 .DS_Store
 kubeconfig*
 rendered.yaml

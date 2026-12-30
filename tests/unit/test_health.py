@@ -1,4 +1,4 @@
-"""Health endpoint tests."""
+"""health endpoint tests"""
 
 import pytest
 from fastapi.testclient import TestClient

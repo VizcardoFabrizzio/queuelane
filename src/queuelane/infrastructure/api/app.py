@@ -1,4 +1,4 @@
-"""FastAPI application factory."""
+"""fastapi application setup"""
 
 from fastapi import FastAPI
 
@@ -9,7 +9,7 @@ from queuelane.logging import configure_logging
 
 
 def create_app(settings: Settings | None = None) -> FastAPI:
-    """Build the FastAPI application with the given settings."""
+    """build the fastapi application with the given settings"""
 
     resolved_settings = settings or get_settings()
     configure_logging(resolved_settings.log_level)

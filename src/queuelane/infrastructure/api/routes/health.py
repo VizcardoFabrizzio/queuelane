@@ -1,4 +1,4 @@
-"""Liveness endpoint."""
+"""health check endpoint"""
 
 from typing import Literal
 

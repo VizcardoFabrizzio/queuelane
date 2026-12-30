@@ -1,4 +1,4 @@
-"""Settings validation tests."""
+"""settings validation tests"""
 
 import pytest
 from pydantic import ValidationError

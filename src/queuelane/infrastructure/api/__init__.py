@@ -1,1 +1,1 @@
-"""HTTP API adapter."""
+"""http api layer"""

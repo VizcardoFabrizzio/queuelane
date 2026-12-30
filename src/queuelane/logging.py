@@ -1,4 +1,4 @@
-"""Structured JSON logging configuration."""
+"""json logging setup"""
 
 import logging
 import sys
@@ -7,7 +7,7 @@ import structlog
 
 
 def configure_logging(level: str) -> None:
-    """Send application and stdlib logs to stdout as JSON."""
+    """send application and library logs to stdout as json"""
 
     numeric_level = logging.getLevelNamesMapping().get(level.upper(), logging.INFO)
     shared_processors: list[structlog.typing.Processor] = [

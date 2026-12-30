@@ -1,4 +1,4 @@
-"""Application settings loaded from environment variables and an optional .env file."""
+"""application settings loaded from environment variables and an optional env file"""
 
 from functools import lru_cache
 from typing import Literal, Self
@@ -9,7 +9,7 @@ from pydantic_settings import BaseSettings, SettingsConfigDict
 
 
 class Settings(BaseSettings):
-    """Validated runtime configuration for the API and workers."""
+    """runtime configuration for the api and workers"""
 
     model_config = SettingsConfigDict(
         env_file=".env",
@@ -80,6 +80,6 @@ class Settings(BaseSettings):
 
 @lru_cache(maxsize=1)
 def get_settings() -> Settings:
-    """Return the process-wide settings instance."""
+    """return the shared settings instance"""
 
     return Settings()
