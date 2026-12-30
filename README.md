@@ -6,14 +6,12 @@ Queuelane accepts jobs over HTTP, persists their state in PostgreSQL, and execut
 
 **Current status**
 
-Early development. The repository provides the FastAPI application, the `/health` endpoint, typed configuration, structured JSON logging and CI for lint, type checks and unit tests.
+Early development. The repository provides the FastAPI application, the /health endpoint, typed configuration, structured JSON logging and CI for lint, type checks and unit tests.
 
 **Development**
 
-```bash
-uv sync --all-groups
-uv run uvicorn queuelane.main:app --reload
-curl http://localhost:8000/health
-```
+    uv sync --all-groups
+    uv run uvicorn queuelane.main:app --reload
+    curl http://localhost:8000/health
 
-Copy `.env.example` to `.env` to override defaults locally.
+Copy .env.example to .env to override defaults locally.
