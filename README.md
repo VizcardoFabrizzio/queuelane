@@ -17,7 +17,3 @@ curl http://localhost:8000/health
 ```
 
 Copy `.env.example` to `.env` to override defaults locally.
-
-**License**
-
-MIT
