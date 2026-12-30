@@ -1,0 +1,29 @@
+# python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+
+# virtual environments
+.venv/
+
+# tooling caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# environment files
+.env
+.env.*
+!.env.example
+
+# local artifacts
+.DS_Store
+kubeconfig*
+rendered.yaml
+sbom.cdx.json
+trivy.sarif
