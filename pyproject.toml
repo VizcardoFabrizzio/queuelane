@@ -1,0 +1,65 @@
+[project]
+name = "queuelane"
+version = "0.1.0"
+description = "Async job queue platform built with FastAPI, Celery, PostgreSQL, Redis and Kubernetes."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+    { name = "VizcardoFabrizzio", email = "vizcardo.fabrizzio.gabriel.cn@gmail.com" }
+]
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "fastapi>=0.170.4",
+    "httpx>=0.29.0",
+    "pydantic-settings>=2.16.4",
+    "structlog>=26.1.0",
+    "uvicorn[standard]>=0.58.0",
+]
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "mypy>=2.5.0",
+    "pytest>=9.2.0",
+    "pytest-cov>=7.1.0",
+    "ruff>=0.17.8",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM", "ASYNC", "RUF"]
+ignore = ["E501"]
+
+[tool.mypy]
+python_version = "3.13"
+strict = true
+warn_unused_ignores = true
+warn_redundant_casts = true
+warn_unreachable = true
+disallow_any_generics = true
+mypy_path = "src"
+packages = ["queuelane"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra --strict-markers"
+markers = [
+    "unit: tests without external dependencies",
+    "integration: tests with PostgreSQL or Redis",
+    "e2e: full API and worker flow",
+]
+
+[tool.coverage.run]
+branch = true
+source = ["queuelane"]
+
+[tool.coverage.report]
+show_missing = true
